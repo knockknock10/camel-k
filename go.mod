@@ -15,11 +15,11 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/jpillora/backoff v1.1.0
 	github.com/magiconair/properties v1.18.13
-	github.com/mattn/go-shellwords v1.0.16
+	github.com/mattn/go-shellwords v1.0.17
 	github.com/onsi/gomega v1.44.0
 	// go get github.com/openshift/api@release-4.21
 	github.com/openshift/api v0.0.0-20260708103422-b1cc68a860b3
-	github.com/operator-framework/api v0.46.0
+	github.com/operator-framework/api v0.47.1
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.95.2
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
@@ -29,7 +29,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
-	github.com/stoewer/go-strcase v1.3.1
+	github.com/stoewer/go-strcase v1.4.0
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/automaxprocs v1.6.0
 	go.uber.org/multierr v1.11.0

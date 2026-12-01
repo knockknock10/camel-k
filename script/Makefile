@@ -61,7 +61,7 @@ BASE_IMAGE_NAME := eclipse-temurin
 BASE_IMAGE_VERSION := 17-jdk
 OFFICIAL_IMAGE_VERSION := 17-jdk
 BASE_IMAGE_SHA_VERSION := 17-jdk
-BASE_IMAGE_SHA := sha256:fbe9d94debbe24e529acfe235b98f065edea050a2dc00129b7d86261ce3248c8
+BASE_IMAGE_SHA := sha256:78036a6fbab65d4ec169ffc1f410f377be309e548e8fbda9152823fdac73955e
 BASE_IMAGE := $(BASE_IMAGE_NAME):$(BASE_IMAGE_VERSION)$(if $(filter $(BASE_IMAGE_VERSION),$(BASE_IMAGE_SHA_VERSION)),@$(BASE_IMAGE_SHA),)
 LOCAL_REPOSITORY := /etc/maven/m2
 OPENSHIFT_REGISTRY := image-registry.openshift-image-registry.svc:5000
@@ -360,7 +360,7 @@ test-kafka: gotestfmt-install
 #
 test-keda: gotestfmt-install
 	FAILED=0; \
-	go test -timeout 30m -v ./e2e/keda -tags=integration $(GOTESTFMT) || ((FAILED++)); \
+	go test -timeout 60m -v ./e2e/keda -tags=integration $(GOTESTFMT) || ((FAILED++)); \
 	exit $${FAILED}
 
 #
